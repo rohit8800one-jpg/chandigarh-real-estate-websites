@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find Buyers — Stallion Real Estate — Homes in Chandigarh — Homes in Chandigarh Tricity, Chandigarh Tricity</title>
+<style>*{box-sizing:border-box;font-family:system-ui,sans-serif}body{margin:0;background:#0d1420;color:#fff;padding:20px}
+.card{background:#16202f;border:1px solid #c9a227;border-radius:16px;padding:24px;max-width:600px;margin:auto}
+h1{color:#e8c766;margin:0 0 6px}.sub{color:#b8c4d6;margin-bottom:16px}
+input{width:100%;padding:14px;border-radius:10px;border:1px solid #2a3a52;background:#0d1420;color:#fff;font-size:16px}
+.btn{display:block;width:100%;padding:15px;border:0;border-radius:12px;background:#c9a227;color:#0d1420;font-size:17px;font-weight:700;margin-top:12px;cursor:pointer}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+.tab{padding:13px;border-radius:10px;border:1px solid #c9a227;background:transparent;color:#e8c766;font-weight:700;cursor:pointer}
+.tab.on{background:#c9a227;color:#0d1420}
+.row{background:#0d1420;border:1px solid #2a3a52;border-radius:12px;padding:14px;margin:10px 0}
+.name{font-weight:700;font-size:17px}.meta{color:#b8c4d6;font-size:14px;margin-top:3px}
+.tag{display:inline-block;background:#2456a6;color:#fff;border-radius:20px;padding:2px 10px;font-size:12px;font-weight:700}
+.tagv{background:#1e7d46}.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.act{text-align:center;padding:11px;border-radius:10px;text-decoration:none;font-weight:700}
+.call{background:#c9a227;color:#0d1420}.wa{background:#25d366;color:#062b16}
+.note{color:#b8c4d6;font-size:14px;line-height:1.6}</style></head><body><div class="card" id="app"></div>
+<script>
+const owners=[["Croma - Sector 22B", "SCO 1094 & 1095, Sector 22B", "8929064228"], ["Meharsons Electronics", "SCO 1096, Sector 22", "9888436699"], ["Reliance Digital", "SCO 1046-1047, Sector 22", "8037002777"], ["LG Best Shop - Modern Sales", "SCO 1116, Himalaya Marg", "9988099090"], ["Samsung SmartPlaza - Sachdeva Electronics", "SCO 2415, Sector 22", "9167991243"], ["Sony Center - Modern Sales", "SCO 1122, Sector 22", "8427679797"], ["BlueStone Jewellery Sector 17", "SCO 131-132, Sector 17", "9372927790"], ["Sant Ram's Jewellers", "SCO 40, Sector 17E", "9872814477"], ["Kalyan Jewellers Sector 17", "SCO 192-193, Sector 17", "9240030958"], ["Reliance Jewels Sector 17", "SCO 123-124, Sector 17", "8291636859"], ["Mukat Hospital", "SCO 47-49, Dakshin Marg", "9023884444"], ["Healing Mother & Child Centre", "SCO 17, Piccadily Rd, Sector 34", "8427243434"], ["TATA.CARS Berkeley", "Industrial Area Phase 1", "9167060994"], ["Mahindra Harbir Automobile", "Industrial Area", "8699964338"], ["Chandigarh Autoz", "Industrial Area", "9888887444"], ["Courtesy Honda", "Industrial Area Phase 1", "8657588480"]];
+let tab='own';
+function login(){document.getElementById('app').innerHTML=
+'<h1>🔍 Find Buyers</h1><div class="sub">Stallion Real Estate — Homes in Chandigarh — Homes in Chandigarh Tricity · Chandigarh Tricity<br>View buyers and leading business owners in your area.</div>'+
+'<input id="pw" type="password" placeholder="Password"><button class="btn" onclick="check()">View Buyers →</button>'}
+function check(){if(document.getElementById('pw').value=='leadsmind2026')show();else alert('Incorrect password');}
+function show(){
+ let body='';
+ if(tab=='own'){
+  body=owners.map(x=>'<div class="row"><span class="tag">POTENTIAL BUYER</span><div class="name">'+x[0]+'</div>'+
+  '<div class="meta">📍 '+x[1]+', Chandigarh Tricity</div><div class="meta">📞 +91 '+x[2]+'</div>'+
+  '<div class="acts"><a class="act call" href="tel:+91'+x[2]+'">📞 Call</a>'+
+  '<a class="act wa" href="https://wa.me/91'+x[2]+'" target="_blank">💬 WhatsApp</a></div></div>').join('');
+ }else{
+  body='<div class="row"><span class="tag tagv">VERIFIED BUYERS</span><div class="note" style="margin-top:10px">Verified buyers who have shown interest in properties on Instagram and Facebook are added here daily, with name, area, budget and contact details. Paid clients are connected with these buyers directly.</div></div>';
+ }
+ document.getElementById('app').innerHTML=
+ '<h1>🔍 Find Buyers — Chandigarh Tricity</h1><div class="sub">Exclusive list for Stallion Real Estate — Homes in Chandigarh — Homes in Chandigarh Tricity</div>'+
+ '<div class="tabs"><button class="tab '+(tab=='ver'?'on':'')+'" onclick="tab=\'ver\';show()">🔥 Verified Buyers</button>'+
+ '<button class="tab '+(tab=='own'?'on':'')+'" onclick="tab=\'own\';show()">🏪 Potential Buyers</button></div>'+body;}
+login();
+</script></body></html>
